@@ -1,0 +1,21 @@
+/* primecoders */
+
+024reg.com
+info@mihalyestarsa.hu
+MeVa1206
+
+x005439
+6B6CPdSJTC
+
+info@whitecollarfashion.hu
+
+switch(strtolower($_SERVER['SERVER_NAME'])) {
+	case 'primecoders.dev':
+		$EW_CONN["DB"] = array("conn" => NULL, "id" => "DB", "type" => "MYSQL", "host" => "localhost", "port" => 3306, "user" => "root", "pass" => "", "db" => "wcf", "qs" => "`", "qe" => "`");
+		break;
+	case 'whitecollarfashion.hu':
+		$EW_CONN["DB"] = array("conn" => NULL, "id" => "DB", "type" => "MYSQL", "host" => "localhost", "port" => 3306, "user" => "x005439_db", "pass" => "6B6CPdSJTC", "db" => "x005439_db", "qs" => "`", "qe" => "`");
+		break;
+}
+
+admin rodnas/phoenix

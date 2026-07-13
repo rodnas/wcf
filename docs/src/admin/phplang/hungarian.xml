@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ew-language date="2016/3/9" version="12.0.0" id="hu" name="Hungarian" desc="Hungarian" author="e.World Technology Ltd.">
+	<locale>
+		<phrase id="locale" value=""/><!-- *** system locale for this language -->
+		<phrase id="use_system_locale" value="1"/><!-- *** change to "0" to disable system locale and use the following settings *** -->
+		<phrase id="decimal_point" value="."/>
+		<phrase id="thousands_sep" value=","/>
+		<phrase id="mon_decimal_point" value="."/>
+		<phrase id="mon_thousands_sep" value=","/>
+		<phrase id="currency_symbol" value="$"/>
+		<phrase id="positive_sign" value=""/>
+		<phrase id="negative_sign" value="-"/>
+		<phrase id="frac_digits" value="2"/>
+		<phrase id="p_cs_precedes" value="1"/>
+		<phrase id="p_sep_by_space" value="0"/>
+		<phrase id="n_cs_precedes" value="1"/>
+		<phrase id="n_sep_by_space" value="0"/>
+		<phrase id="p_sign_posn" value="3"/>
+		<phrase id="n_sign_posn" value="3"/>
+		<phrase id="time_zone" value="US/Pacific"/><!-- *** used for multi-language site only *** -->
+	</locale>
+	<global>
+		<phrase id="actiondeleted" value="Törölt"/>
+		<phrase id="actioninserted" value="Beszúrt"/>
+		<phrase id="actioninsertedgridadd" value="Inserted (Grid-Add)"/>
+		<phrase id="actionupdated" value="Módosított"/>
+		<phrase id="actionupdatedgridedit" value="Updated (Grid-Edit)"/>
+		<phrase id="actionupdatedmultiupdate" value="Updated (Multi-Update)"/>
+		<phrase id="activateaccount" value="Your account is activated"/>
+		<phrase id="activatefailed" value="Activation failed"/>
+		<phrase id="add" value="Felvitel"/>
+		<phrase id="addblankrow" value="Felvitel Üres Sor" class="glyphicon glyphicon-plus ewIcon"/><!-- v11 -->
+		<phrase id="addbtn" value="Felvitel"/>
+		<phrase id="addlink" value="Felvitel" class="glyphicon glyphicon-plus ewIcon"/><!-- v11 -->
+		<phrase id="addmasterdetaillink" value="Master/Detail Add" class="icon-md-add ewIcon"/><!-- v11 -->
+		<phrase id="addsuccess" value="Felvitel sikeres"/>
+		<phrase id="advancedsearch" value="Haladó Keresés"/><!-- v11 -->
+		<phrase id="advancedsearchbtn" value="Haladó Keresés" class="icon-advanced-search ewIcon"/><!-- v11 -->
+		<phrase id="allrecords" value="Összes"/>
+		<phrase id="allword" value="Összes szó"/>
+		<phrase id="alwaysask" value="Always ask for my user name and password"/>
+		<phrase id="anyword" value="Bármely szó"/>
+		<phrase id="audittrailautologin" value="autologin"/>
+		<phrase id="audittrailfailedattempt" value="failed attempt: %n"/>
+		<phrase id="audittrailuserloggedin" value="user already logged in"/>
+		<phrase id="audittrailpasswordexpired" value="password expired"/>
+		<phrase id="audittraillogin" value="belépés"/>
+		<phrase id="audittraillogout" value="kilépés"/>
+		<phrase id="autologin" value="Auto login until I logout explicitly"/>
+		<phrase id="average" value="Átlag"/>
+		<phrase id="backtolist" value="Vissza a listához"/>
+		<phrase id="backtologin" value="Vissza a login oldalhoz"/>
+		<phrase id="backtomasterrecordpage" value="Back to master table"/>
+		<phrase id="batchdeletebegin" value="*** Batch delete begin ***"/>
+		<phrase id="batchdeleterollback" value="*** Batch delete rollback ***"/>
+		<phrase id="batchdeletesuccess" value="*** Batch delete successful ***"/>
+		<phrase id="batchinsertbegin" value="*** Batch insert begin ***"/>
+		<phrase id="batchinsertrollback" value="*** Batch insert rollback ***"/>
+		<phrase id="batchinsertsuccess" value="*** Batch insert successful ***"/>
+		<phrase id="batchupdatebegin" value="*** Batch update begin ***"/>
+		<phrase id="batchupdaterollback" value="*** Batch update rollback ***"/>
+		<phrase id="batchupdatesuccess" value="*** Batch update successful ***"/>
+		<phrase id="buttonactions" value="Műveletek" class="icon-options ewIcon"/><!-- v11 -->
+		<phrase id="buttonaddedit" value="Felvitel/Módosítás" class="icon-addedit ewIcon"/><!-- v11 -->
+		<phrase id="buttondetails" value="Master/Detail" class="icon-master-detail ewIcon"/><!-- v11 -->
+		<phrase id="buttonexport" value="Export" class="icon-export ewIcon"/><!-- v11 -->
+		<phrase id="buttonlistoptions" value="Opciók" class="icon-options ewIcon"/><!-- v11 -->
+		<phrase id="buttonsearch" value="Keresés" class="icon-search ewIcon"/><!-- v11 -->
+		<phrase id="cancelbtn" value="Mégse"/>
+		<phrase id="cancellink" value="Mégse" class="glyphicon glyphicon-remove ewIcon"/><!-- v11 -->
+		<phrase id="changepwd" value="Jelszó Csere"/>
+		<phrase id="changepwdpage" value="Jelszó Csere"/>
+		<phrase id="changepwdbtn" value="Csere"/>
+		<phrase id="choosefilebtn" value="Válassz..."/><!-- v11 -->
+		<phrase id="choosefile" value="Válassz fájlt"/><!-- v11 -->
+		<phrase id="choosefiles" value="Válassz fájlokat"/><!-- v11 -->
+		<phrase id="clickrecaptcha" value="Please click reCAPTCHA" client="1"/><!-- v12 -->
+		<phrase id="confirm" value="Megerősít"/>
+		<phrase id="confirmbtn" value="Megerősít"/>
+		<phrase id="confirmcancel" value="Valóban Mégse?" client="1"/><!-- v12 -->
+		<phrase id="confirmpassword" value="Jelszó megerősítés"/>
+		<phrase id="conflictcancellink" value="Mégse"/>
+		<phrase id="lightboxtitle" value=" " client="1"/><!-- v11 -->
+		<phrase id="lightboxcurrent" value="kép {current} ből {total}" client="1"/><!-- Note: DO NOT translate "{current}" and "{total}" --><!-- v11 -->
+		<phrase id="lightboxprevious" value="előző" client="1"/><!-- v11 -->
+		<phrase id="lightboxnext" value="következő" client="1"/><!-- v11 -->
+		<phrase id="lightboxclose" value="bezár" client="1"/><!-- v11 -->
+		<phrase id="lightboxxhrerror" value="This content failed to load." client="1"/><!-- v11 -->
+		<phrase id="lightboximgerror" value="This image failed to load." client="1"/><!-- v11 -->
+		<phrase id="copy" value="Másolás"/>
+		<phrase id="copylink" value="Másolás" class="icon-copy ewIcon"/><!-- v11 -->
+		<phrase id="count" value="Számolás"/>
+		<phrase id="countselected" value="%s választott" client="1"/><!-- v12 -->
+		<phrase id="currentpassword" value="Aktuális jelszó: " client="1"/><!-- v12 -->
+		<phrase id="customactioncompleted" value="'%s' kész"/>
+		<phrase id="customactioncancelled" value="'%s' mégse"/>
+		<phrase id="customactionfailed" value="'%s' sikertelen"/><!-- v12 -->
+		<phrase id="customactionnotallowed" value="'%s' nem engedélyezett"/><!-- v12 -->
+		<phrase id="customview" value="CUSTOM VIEW"/>
+		<phrase id="delete" value="Törlés"/>
+		<phrase id="deletebtn" value="Törlés"/>
+		<phrase id="deletecancelled" value="Törlés mégse"/>
+		<phrase id="deleteconfirmmsg" value="Valóban törölni akarod?" client="1"/>
+		<phrase id="deletefilter" value="Törlés szűrő"/><!-- v12 -->
+		<phrase id="deletefilterconfirm" value="Törlés szűrő %?" client="1"/><!-- v12 -->
+		<phrase id="deletelink" value="Törlés" class="glyphicon glyphicon-trash ewIcon"/><!-- v11 -->
+		<phrase id="deleteselectedlink" value="Kijelöltek törlése" class="glyphicon glyphicon-trash ewIcon"/><!-- v11 -->
+		<phrase id="deletesuccess" value="Törlés sikeres"/>
+		<phrase id="detaillink" value=""/>
+		<phrase id="detailcount" value="&lt;span dir='ltr'&gt;(%c)&lt;/span&gt;"/><!-- v11 -->
+		<phrase id="masterdetailcopylink" value="Master/Detail Copy" class="icon-md-copy ewIcon"/><!-- v11 -->
+		<phrase id="masterdetaileditlink" value="Master/Detail Edit" class="icon-md-edit ewIcon"/><!-- v11 -->
+		<phrase id="masterdetaillistlink" value="Detail List" class="icon-table ewIcon"/><!-- v11 -->
+		<phrase id="masterdetailviewlink" value="Master/Detail View" class="icon-md-view ewIcon"/><!-- v11 -->
+		<phrase id="dupindex" value="Duplicate value '%v' for unique index '%f'"/>
+		<phrase id="dupkey" value="Duplicate primary key: '%f'"/>
+		<phrase id="edit" value="Módosítás"/>
+		<phrase id="editlink" value="Módosítás" class="icon-edit ewIcon"/><!-- v11 -->
+		<phrase id="enterfiltername" value="Enter filter name" client="1"/><!-- v12 -->
+		<phrase id="enternewpassword" value="Please enter new password" client="1"/>
+		<phrase id="enteroldpassword" value="Please enter old password" client="1"/>
+		<phrase id="enterpassword" value="Please enter password" client="1"/>
+		<phrase id="enterpwd" value="Please enter password" client="1"/>
+		<phrase id="enterrequiredfield" value="Please enter required field - %s"/><!-- v11 -->
+		<phrase id="entersearchcriteria" value="Please enter search criteria"/>
+		<phrase id="enterusername" value="Please enter username" client="1"/>
+		<phrase id="entervalidatecode" value="Enter the validation code shown" client="1"/><!-- v11 -->
+		<phrase id="entersenderemail" value="Please enter sender email" client="1"/>
+		<phrase id="enterpropersenderemail" value="Exceed maximum sender email count or email address incorrect" client="1"/>
+		<phrase id="enterrecipientemail" value="Please enter recipient email" client="1"/>
+		<phrase id="enterproperrecipientemail" value="Exceed maximum recipient email count or email address incorrect" client="1"/>
+		<phrase id="enterproperccemail" value="Exceed maximum cc email count or email address incorrect" client="1"/>
+		<phrase id="enterproperbccemail" value="Exceed maximum bcc email count or email address incorrect" client="1"/>
+		<phrase id="entersubject" value="Please enter subject" client="1"/>
+		<phrase id="emailformsender" value="From"/>
+		<phrase id="emailformrecipient" value="To"/>
+		<phrase id="emailformcc" value="Cc"/>
+		<phrase id="emailformbcc" value="Bcc"/>
+		<phrase id="emailformsubject" value="Subject"/>
+		<phrase id="emailformmessage" value="Message"/>
+		<phrase id="emailformcontenttype" value="Send as"/>
+		<phrase id="emailformcontenttypeurl" value="URL"/>
+		<phrase id="emailformcontenttypehtml" value="HTML"/>
+		<phrase id="enteruid" value="Please enter user ID" client="1"/>
+		<phrase id="entervalidemail" value="Please enter valid Email Address" client="1"/>
+		<phrase id="exactphrase" value="Exact phrase"/>
+		<phrase id="exceedmaxretry" value="Exceed maximum login retry count. Account is locked. Please try again in %t minutes"/>
+		<phrase id="exceedmaxemailexport" value="Exceed maximum export email count. Please try again later"/>
+		<phrase id="exporttocsv" value="Export to CSV" class="icon-csv ewIcon"/><!-- v11 -->
+		<phrase id="exporttocsvtext" value="CSV"/>
+		<phrase id="exporttoemail" value="Email" class="icon-email ewIcon"/><!-- v11 -->
+		<phrase id="exporttoemailtext" value="Email" client="1"/>
+		<phrase id="exporttoexcel" value="Export to Excel" class="icon-excel ewIcon"/><!-- v11 -->
+		<phrase id="exporttoexceltext" value="Excel"/>
+		<phrase id="exporttohtml" value="Export to HTML" class="icon-html ewIcon"/><!-- v11 -->
+		<phrase id="exporttohtmltext" value="HTML"/>
+		<phrase id="exporttopdf" value="Export to PDF" class="icon-pdf ewIcon"/><!-- v11 -->
+		<phrase id="exporttopdftext" value="PDF"/>
+		<phrase id="exporttoword" value="Export to Word" class="icon-word ewIcon"/><!-- v11 -->
+		<phrase id="exporttowordtext" value="Word"/>
+		<phrase id="exporttoxml" value="Export to XML" class="icon-xml ewIcon"/><!-- v11 -->
+		<phrase id="exporttoxmltext" value="XML"/>
+		<phrase id="failedtosendmail" value="Failed to send mail. "/>
+		<phrase id="fieldname" value="Field Name"/>
+		<phrase id="fieldrequiredindicator" value="&lt;span class=&quot;ewRequired&quot;&gt;&amp;nbsp;*&lt;/span&gt;"/>
+		<phrase id="filenotfound" value="Fájl nem található"/><!-- *** characters need to be supported by EW_TMP_IMAGE_FONT *** -->
+		<phrase id="filter" value="Szűrő"/><!-- v12 -->
+		<phrase id="filtername" value="Szűrő neve" client="1"/><!-- v12 -->
+		<phrase id="filters" value="Szűrők" class="icon-filter ewIcon"/><!-- v12 -->
+		<phrase id="overwritebtn" value="Felülír"/>
+		<phrase id="overwritelink" value="Felülír"/>
+		<phrase id="forgotpwd" value="Elfelejtett Jelszó"/>
+		<phrase id="goback" value="Vissza"/>
+		<phrase id="gridaddcancelled" value="Grid add cancelled"/><!-- v11 -->
+		<phrase id="gridaddlink" value="Grid Add" class="icon-grid-add ewIcon"/><!-- v11 -->
+		<phrase id="gridcancellink" value="Cancel" class="glyphicon glyphicon-remove ewIcon"/><!-- v11 -->
+		<phrase id="grideditcancelled" value="Grid edit cancelled"/><!-- v11 -->
+		<phrase id="grideditlink" value="Grid Edit" class="icon-grid-edit ewIcon"/><!-- v11 -->
+		<phrase id="gridinsertlink" value="Insert" class="glyphicon glyphicon-ok ewIcon"/><!-- v11 -->
+		<phrase id="gridsavelink" value="Save" class="glyphicon glyphicon-ok ewIcon"/><!-- v11 -->
+		<phrase id="highlight" value="Kiemelés"/><!-- v11 -->
+		<phrase id="highlightbtn" value="Kiemelés" class="icon-highlight ewIcon"/><!-- v11 -->
+		<phrase id="homepage" value="Nyitó" class="glyphicon glyphicon-home ewIcon"/><!-- v11 -->
+		<phrase id="incorrectcreditcard" value="Incorrect credit card number"/>
+		<phrase id="incorrectdateymd" value="Incorrect date, format = yyyy%smm%sdd"/>
+		<phrase id="incorrectdatemdy" value="Incorrect date, format = mm%sdd%syyyy"/>
+		<phrase id="incorrectdatedmy" value="Incorrect date, format = dd%smm%syyyy"/>
+		<phrase id="incorrectshortdateymd" value="Incorrect date, format = yy%smm%sdd"/>
+		<phrase id="incorrectshortdatemdy" value="Incorrect date, format = mm%sdd%syy"/>
+		<phrase id="incorrectshortdatedmy" value="Incorrect date, format = dd%smm%syy"/>
+		<phrase id="incorrectemail" value="Incorrect email" client="1"/>
+		<phrase id="incorrectfield" value="Incorrect field" client="1"/>
+		<phrase id="incorrectfloat" value="Incorrect floating point number" client="1"/>
+		<phrase id="incorrectguid" value="Incorrect GUID" client="1"/>
+		<phrase id="incorrectinteger" value="Incorrect integer" client="1"/>
+		<phrase id="incorrectphone" value="Incorrect phone number" client="1"/>
+		<phrase id="incorrectregexp" value="Regular expression not matched" client="1"/>
+		<phrase id="incorrectrange" value="Number must be between %1 and %2" client="1"/>
+		<phrase id="incorrectssn" value="Incorrect social security number" client="1"/>
+		<phrase id="incorrecttime" value="Incorrect time (hh:mm:ss)" client="1"/>
+		<phrase id="incorrectzip" value="Incorrect ZIP code" client="1"/>
+		<phrase id="inlineaddlink" value="Inline Add" class="icon-inline-add ewIcon"/><!-- v11 -->
+		<phrase id="inlinecopylink" value="Inline Copy" class="icon-inline-copy ewIcon"/><!-- v11 -->
+		<phrase id="inlineeditlink" value="Inline Edit" class="icon-inline-edit ewIcon"/><!-- v11 -->
+		<phrase id="insertcancelled" value="Beszúrás mégse"/>
+		<phrase id="insertfailed" value="Beszúrás sikertelen" client="1"/>
+		<phrase id="insertlink" value="Beszúrás" class="glyphicon glyphicon-ok ewIcon"/><!-- v11 -->
+		<phrase id="insertsuccess" value="Beszúrás sikeres"/>
+		<phrase id="invalidemail" value="Invalid Email"/>
+		<phrase id="invalidfield" value="Invalid Field"/>
+		<phrase id="invalidkeyvalue" value="Invalid key value"/>
+		<phrase id="invalidrecord" value="Invalid Record! Key is null" client="1"/>
+		<phrase id="invalidpostrequest" value="Invalid post request"/><!-- v11 -->
+		<phrase id="invalidparameter" value="Invalid Parameter"/>
+		<phrase id="invalidpassword" value="Invalid Password"/>
+		<phrase id="invalidnewpassword" value="Invalid New Password"/>
+		<phrase id="invaliduidpwd" value="Incorrect user ID or password"/>
+		<phrase id="keep" value="Keep"/>
+		<phrase id="language" value="Nyelv"/>
+		<phrase id="listactionbutton" value="Műveletek" class="icon-user ewIcon"/><!-- v12 -->
+		<phrase id="loading" value="Betöltés..." client="1"/>
+		<phrase id="login" value="Belépés"/>
+		<phrase id="logincancelled" value="Belépés mégse"/>
+		<phrase id="loginoptions" value="Opciók"/><!-- v11 -->
+		<phrase id="loginpage" value="Belépés"/>
+		<phrase id="logout" value="Kilépés"/>
+		<phrase id="masterrecord" value="Master Record: "/>
+		<phrase id="maxfilesize" value="Max. file size (%s bytes) exceeded." client="1"/>
+		<phrase id="messageok" value="OK" client="1"/>
+		<phrase id="mismatchpassword" value="Mismatch Password" client="1"/>
+		<phrase id="missinglookuptablename" value="Missing lookup table name"/>
+		<phrase id="missingdisplayfieldname" value="Missing display field name"/>
+		<phrase id="missingdisplayfieldvalue" value="Missing display field value"/>
+		<phrase id="missinguserlevelid" value="Missing User Level ID"/>
+		<phrase id="missinguserlevelname" value="Missing User Level name"/>
+		<phrase id="mobilemenu" value="Menü"/>
+		<phrase id="multiplemasterdetails" value="Master/Detail" class="icon-master-detail ewIcon"/><!-- v11 -->
+		<phrase id="new" value="Új"/>
+		<phrase id="newpassword" value="Új Jelszó"/>
+		<phrase id="newvalue" value="Új érték"/><!-- v12 -->
+		<phrase id="next" value="Következő" client="1"/><!-- v12 -->
+		<phrase id="noaddrecord" value="No records to be added" client="1"/>
+		<phrase id="nofieldselected" value="No field selected for update" client="1"/>
+		<phrase id="nopermission" value="You do not have permission to access the page."/>
+		<phrase id="noaddpermission" value="You do not have permission to add the record."/>
+		<phrase id="nodeletepermission" value="You do not have permission to delete the record."/>
+		<phrase id="noeditpermission" value="You do not have permission to edit the record."/>
+		<phrase id="norecord" value="Nem találhatóak recordok"/>
+		<phrase id="norecordforkey" value="No record found for key = "/>
+		<phrase id="norecordselected" value="No records selected" client="1"/>
+		<phrase id="notablegenerated" value="No tables generated"/>
+		<phrase id="nouserlevel" value="No user level settings."/>
+		<phrase id="of" value="/"/>
+		<phrase id="old" value="Régi"/>
+		<phrase id="oldpassword" value="Régi Jelszó"/>
+		<phrase id="optionalreadyexist" value="Option already exists"/>
+		<phrase id="page" value="Oldal"/>
+		<phrase id="pagerfirst" value="Első"/>
+		<phrase id="pagerlast" value="Utolsó"/>
+		<phrase id="pagernext" value="Következő"/>
+		<phrase id="pagerprevious" value="Előző"/>
+		<phrase id="password" value="Jelszó"/>
+		<phrase id="passwordmask" value="********"/><!-- v12 -->
+		<phrase id="passwordrequest" value="Password Request"/>
+		<phrase id="passwordchanged" value="Password Changed"/>
+		<phrase id="passwordexpired" value="Password Expired. Please change password."/>
+		<phrase id="passwordstrength" value="Strength: %p" client="1"/><!-- v12 -->
+		<phrase id="passwordtoosimple" value="Your password is too simple" client="1"/><!-- v12 -->
+		<phrase id="generatepassword" value="Generate password" class="glyphicon glyphicon-flash ewIcon"/><!-- v12 -->
+		<phrase id="permission" value="Jogok" class="icon-user ewIcon"/><!-- v11 -->
+		<phrase id="permissionaddcopy" value="Felvitel/Másolás"/>
+		<phrase id="permissiondelete" value="Törlés"/>
+		<phrase id="permissionedit" value="Módosítás"/>
+		<phrase id="permissionlistsearchview" value="Lista/Keresés/Megtekintés"/>
+		<phrase id="permissionlist" value="Lista"/>
+		<phrase id="permissionsearch" value="Keresés"/>
+		<phrase id="permissionview" value="Megtekintés"/>
+		<phrase id="pickdate" value="dátum választás"/>
+		<phrase id="pleaseselect" value="Válassz" client="1"/><!-- v12 -->
+		<phrase id="pleasewait" value="Várj..." client="1"/>
+		<phrase id="primarykeyunspecified" value="Primary key unspecified"/>
+		<phrase id="printerfriendly" value="Printer Friendly" class="icon-print ewIcon"/><!-- v11 -->
+		<phrase id="printerfriendlytext" value="Printer Friendly"/>
+		<phrase id="prev" value="Előző" client="1"/><!-- v12 -->
+		<phrase id="pwdemailsent" value="Password sent to your email"/>
+		<phrase id="resetpwdemailsent" value="The reset password email has been sent to you"/>
+		<phrase id="quicksearch" value="Gyors Keresés"/>
+		<phrase id="quicksearchbtn" value="Keresés"/>
+		<phrase id="quicksearchauto" value="Auto" client="1"/><!-- v11 -->
+		<phrase id="quicksearchautoshort" value="" client="1"/><!-- v11 -->
+		<phrase id="quicksearchall" value="Összes kulcsszó" client="1"/><!-- v11 -->
+		<phrase id="quicksearchallshort" value="Összes" client="1"/><!-- v11 -->
+		<phrase id="quicksearchany" value="Bármely kulcsszó" client="1"/><!-- v11 -->
+		<phrase id="quicksearchanyshort" value="Bármely" client="1"/><!-- v11 -->
+		<phrase id="quicksearchexact" value="Pontos egyezés" client="1"/><!-- v11 -->
+		<phrase id="quicksearchexactshort" value="Pontos" client="1"/><!-- v11 -->
+		<phrase id="record" value="Rekordok"/>
+		<phrase id="recordchangedbyotheruser" value="Data has been changed by other user. Click [Reload] to retrieve the changed data (your data in the form will be overwritten) or click [Overwrite] to overwrite the changed data."/>
+		<phrase id="recorddeleted" value="rekord(ok) törölve"/>
+		<phrase id="recordinserted" value="rekord(ok) beszúrva"/>
+		<phrase id="recordupdated" value="rekord(ok) módosítva"/>
+		<phrase id="recordsperpage" value="Oldal Méret"/>
+		<phrase id="register" value="Register"/>
+		<phrase id="registerbtn" value="Register"/>
+		<phrase id="registersuccess" value="Registration succeeded"/>
+		<phrase id="registersuccessactivate" value="Registration succeeded. An email has been sent to your email address, please click the link in the email to activate your account."/>
+		<phrase id="registerpage" value="Registration"/>
+		<phrase id="relatedrecordrequired" value="You cannot add or update a record because the foreign key value does not exist in the master table '%t'"/>
+		<phrase id="relatedrecordexists" value="You cannot delete a record because related records exist in the detail table '%t'"/>
+		<phrase id="reloadbtn" value="Újratöltés"/>
+		<phrase id="reloadlink" value="Újratöltés"/>
+		<phrase id="rememberme" value="Emlékezz"/>
+		<phrase id="remove" value="Eltávolít"/>
+		<phrase id="replace" value="Cserél"/>
+		<phrase id="report" value="Jelentés"/>
+		<phrase id="requestpwdpage" value="Request Password"/>
+		<phrase id="reset" value="Alapállapot"/>
+		<phrase id="resendregisteremailbtn" value="Resend registration email"/><!-- v12 -->
+		<phrase id="resendregisteremailsuccess" value="Registration email for user '%u' has been re-sent"/><!-- v12 -->
+		<phrase id="resendregisteremailfailure" value="Failed to re-send register email for user '%u' has failed"/><!-- v12 -->
+		<phrase id="resetconcurrentuserbtn" value="Reset concurrent user session"/><!-- v12 -->
+		<phrase id="resetconcurrentusersuccess" value="Session for user '%u' has been reset"/><!-- v12 -->
+		<phrase id="resetconcurrentuserfailure" value="Failed to reset session for user '%u'"/><!-- v12 -->
+		<phrase id="resetloginretrybtn" value="Reset login retry count"/><!-- v12 -->
+		<phrase id="resetloginretrysuccess" value="Login retry count for user '%u' has been reset"/><!-- v12 -->
+		<phrase id="resetloginretryfailure" value="Failed to reset login retry count for user '%u'"/><!-- v12 -->
+		<phrase id="resetsearchbtn" value="Reset" class="icon-reset-search ewIcon"/><!-- v11 -->
+		<phrase id="resetsearch" value="Alapállapot"/>
+		<phrase id="rptavg" value="Átlag"/>
+		<phrase id="rptdtlrec" value="Detail Records"/>
+		<phrase id="rptgrandtotal" value="Grand Total"/>
+		<phrase id="rptmax" value="Maximum"/>
+		<phrase id="rptmin" value="Minimum"/>
+		<phrase id="rptsum" value="Sum"/>
+		<phrase id="rptsumhead" value="Summary for"/>
+		<phrase id="savebtn" value="Mentés"/><!-- v11 -->
+		<phrase id="savecurrentfilter" value="Szűrő mentés"/><!-- v12 -->
+		<phrase id="saveusername" value="Save my user name"/>
+		<phrase id="search" value="Keresés"/>
+		<phrase id="searchbtn" value="Keresés" class="glyphicon glyphicon-search ewIcon"/><!-- v11 -->
+		<phrase id="searchpanel" value="Keresés Panel"/><!-- v11 -->
+		<phrase id="sendemailbtn" value="Küldés"/>
+		<phrase id="sendemailsuccess" value="Email küldés sikeres" client="1"/>
+		<phrase id="sendpwd" value="Küldés"/>
+		<phrase id="sequencenumber" value="%s."/>
+		<phrase id="sessionwillexpire" value="Your session will expire in %s seconds. Click OK to continue your session." client="1"/><!-- v12 -->
+		<phrase id="sessionexpired" value="Your session has expired." client="1"/><!-- v12 -->
+		<phrase id="setpasswordexpiredbtn" value="Set password expired"/><!-- v12 -->
+		<phrase id="setpasswordexpiredsuccess" value="Password for user '%u' has been set as expired"/><!-- v12 -->
+		<phrase id="setpasswordexpiredfailure" value="Failed to set password for user '%u' as expired"/><!-- v12 -->
+		<phrase id="showallbtn" value="Összes" class="icon-reset-search ewIcon"/><!-- v11 -->
+		<phrase id="showall" value="Összes"/><!-- v11 -->
+		<phrase id="srchlegend" value=""/>
+		<phrase id="table" value="TABLE"/>
+		<phrase id="tbltypetable" value="Table: "/>
+		<phrase id="tbltypeview" value="View: "/>
+		<phrase id="tbltypecustomview" value="Custom View: "/>
+		<phrase id="tbltypereport" value="Report: "/>
+		<phrase id="to" value="-"/>
+		<phrase id="total" value="Összes"/>
+		<phrase id="unauthorizeduserid" value="The current user (%c) is not authorized to assign the user ID (%u)."/>
+		<phrase id="unauthorizedparentuserid" value="The current user (%c) is not authorized to assign the parent user ID (%p)."/>
+		<phrase id="unauthorizedmasteruserid" value="The current user (%c) is not authorized to insert the record. Master filter: %f"/>
+		<phrase id="update" value="Módosítás"/>
+		<phrase id="updatebtn" value="Módosítás"/>
+		<phrase id="updatecancelled" value="Módosítás mégse"/>
+		<phrase id="updatefailed" value="Módosítás sikertelen"/>
+		<phrase id="updatelink" value="Módosítás" class="glyphicon glyphicon-ok ewIcon"/><!-- v11 -->
+		<phrase id="updateselectall" value="Összes kiválasztás"/><!-- v11 -->
+		<phrase id="updateselectedlink" value="Kiválasztottak módosítása" class="icon-edit ewIcon"/><!-- v11 -->
+		<phrase id="updatesuccess" value="Módosítás sikeres"/>
+		<phrase id="uploading" value="Feltöltés..." client="1"/>
+		<phrase id="uploadstart" value="Start" client="1"/>
+		<phrase id="uploadcancel" value="Mégse" client="1"/>
+		<phrase id="uploaddelete" value="Törlés" client="1"/>
+		<phrase id="uploadoverwrite" value="Régi felülírása?" client="1"/>
+		<phrase id="uploaderrmsg1" value="The uploaded file exceeds the upload_max_filesize directive in php.ini"/>
+		<phrase id="uploaderrmsg2" value="The uploaded file exceeds the MAX_FILE_SIZE directive that was specified in the HTML form"/>
+		<phrase id="uploaderrmsg3" value="The uploaded file was only partially uploaded"/>
+		<phrase id="uploaderrmsg4" value="No file was uploaded"/>
+		<phrase id="uploaderrmsg6" value="Missing a temporary folder"/>
+		<phrase id="uploaderrmsg7" value="Failed to write file to disk"/>
+		<phrase id="uploaderrmsg8" value="A PHP extension stopped the file upload"/>
+		<phrase id="uploaderrmsgpostmaxsize" value="The uploaded file exceeds the post_max_size directive in php.ini"/>
+		<phrase id="uploaderrmsgmaxfilesize" value="File is too big" client="1"/>
+		<phrase id="uploaderrmsgminfilesize" value="File is too small" client="1"/>
+		<phrase id="uploaderrmsgacceptfiletypes" value="File type not allowed" client="1"/>
+		<phrase id="uploaderrmsgmaxnumberoffiles" value="Maximum number of files exceeded" client="1"/>
+		<phrase id="uploaderrmsgmaxwidth" value="Image exceeds maximum width"/>
+		<phrase id="uploaderrmsgminwidth" value="Image requires a minimum width"/>
+		<phrase id="uploaderrmsgmaxheight" value="Image exceeds maximum height"/>
+		<phrase id="uploaderrmsgminheight" value="Image requires a minimum height"/>
+		<phrase id="uploaderrmsgmaxfilelength" value="Total length of file names exceeds field length" client="1"/>
+		<phrase id="useradministrator" value="Administrator" client="1"/><!-- v12 -->
+		<phrase id="useranonymous" value="Anonymous" client="1"/><!-- v12 -->
+		<phrase id="userdefault" value="Default" client="1"/><!-- v12 -->
+		<phrase id="useremail" value="Email"/>
+		<phrase id="userexists" value="User already exists"/>
+		<phrase id="userlevel" value="User Level: "/>
+		<phrase id="userleveladministratorname" value="User level name for user level -1 must be 'Administrator'" client="1"/>
+		<phrase id="userlevelanonymousname" value="User level name for user level -2 must be 'Anonymous'" client="1"/><!-- v12 -->
+		<phrase id="userlevelpermission" value="User Level Permissions"/>
+		<phrase id="userlevelidinteger" value="User Level ID must be integer" client="1"/>
+		<phrase id="userleveldefaultname" value="User level name for user level 0 must be 'Default'" client="1"/>
+		<phrase id="userlevelidincorrect" value="User defined User Level ID must be larger than 0" client="1"/>
+		<phrase id="userlevelnameincorrect" value="User defined User Level name cannot be 'Administrator' or 'Default'" client="1"/>
+		<phrase id="userloggedin" value="User '%u' already logged in"/>
+		<phrase id="username" value="Felhasználónév"/>
+		<phrase id="userprofilecorrupted" value="User profile is corrupted. Please logout and login again"/>
+		<phrase id="valuenotexist" value="Value does not exist" client="1"/><!-- v11 -->
+		<phrase id="view" value="Megtekintés"/>
+		<phrase id="viewimagegallery" value="Click a kép megtekintéshez"/><!-- v12 -->
+		<phrase id="viewlink" value="Megtekintés" class="icon-view ewIcon"/><!-- v11 -->
+		<phrase id="viewpageaddlink" value="Felvitel" class="glyphicon glyphicon-plus ewIcon"/><!-- v11 -->
+		<phrase id="viewpagecopylink" value="Másolás" class="icon-copy ewIcon"/><!-- v11 -->
+		<phrase id="viewpagedeletelink" value="Törlés" class="glyphicon glyphicon-trash ewIcon"/><!-- v11 -->
+		<phrase id="viewpagedetaillink" value=""/>
+		<phrase id="viewpageeditlink" value="Módosítás" class="icon-edit ewIcon"/><!-- v11 -->
+		<phrase id="wrongfiletype" value="File type is not allowed." client="1"/>
+		<phrase id="tableorview" value="Tables"/>
+		<phrase id="=" value="&amp;nbsp;"/><!-- v12 -->
+		<phrase id="equal" value="="/><!-- v12 -->
+		<phrase id="&lt;&gt;" value="&amp;lt;&amp;gt;"/>
+		<phrase id="&lt;" value="&amp;lt;"/>
+		<phrase id="&lt;=" value="&amp;lt;="/>
+		<phrase id="&gt;" value="&amp;gt;"/>
+		<phrase id="&gt;=" value="&amp;gt;="/>
+		<phrase id="like" value="contains"/>
+		<phrase id="not like" value="does not contain"/><!-- v11.0.3 -->
+		<phrase id="starts with" value="starts with"/>
+		<phrase id="ends with" value="ends with"/>
+		<phrase id="is null" value="is null"/>
+		<phrase id="is not null" value="is not null"/>
+		<phrase id="between" value="között"/>
+		<phrase id="and" value="és"/>
+		<phrase id="or" value="vagy"/>
+	</global>
+	<project><phrase id="bodytitle" value="Admin White Collar"/>
+<phrase id="footertext" value="&amp;copy;2016 Primecoders"/>
+<menu id="20"><phrase id="menutext" value="Tartalom"/>
+</menu>
+<menu id="22"><phrase id="menutext" value="Kapcsolat"/>
+</menu>
+<menu id="14"><phrase id="menutext" value="Admin"/>
+</menu>
+<menu id="1"><phrase id="menutext" value="Tartalom típus"/>
+</menu>
+<menu id="7"><phrase id="menutext" value="Oldal"/>
+</menu>
+<menu id="8"><phrase id="menutext" value="Oldal rész"/>
+</menu>
+<menu id="6"><phrase id="menutext" value="Nyelv"/>
+</menu>
+<menu id="10"><phrase id="menutext" value="Rendszer"/>
+</menu>
+<menu id="9"><phrase id="menutext" value="Státusz"/>
+</menu>
+<menu id="12"><phrase id="menutext" value="Felhasználó"/>
+</menu>
+<menu id="3"><phrase id="menutext" value="Csoport"/>
+</menu>
+<menu id="4"><phrase id="menutext" value="Csoport jogok"/>
+</menu>
+<table id="core_content_type"><phrase id="tblcaption" value="Tartalom típus"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="itemvalue"><phrase id="fldcaption" value="Érték"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_groups"><phrase id="tblcaption" value="Csoport"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="name"><phrase id="fldcaption" value="Név"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_groups_permissions"><phrase id="tblcaption" value="Csoport jogok"/>
+<field id="core_groupsid"><phrase id="fldcaption" value="Csoport"/>
+</field>
+<field id="_tablename"><phrase id="fldcaption" value="Tábla/Modul"/>
+</field>
+<field id="permission"><phrase id="fldcaption" value="Jog"/>
+</field>
+</table>
+<table id="core_language"><phrase id="tblcaption" value="Nyelv"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="imagename"><phrase id="fldcaption" value="Kép"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_page"><phrase id="tblcaption" value="Oldal"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="name"><phrase id="fldcaption" value="Megnevezés"/>
+</field>
+<field id="itemvalue"><phrase id="fldcaption" value="Érték"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_page_part"><phrase id="tblcaption" value="Oldal rész"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="name"><phrase id="fldcaption" value="Megnevezés"/>
+</field>
+<field id="itemvalue"><phrase id="fldcaption" value="Érték"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_status"><phrase id="tblcaption" value="Státusz"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="itemvalue"><phrase id="fldcaption" value="Érték"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_system"><phrase id="tblcaption" value="Rendszer"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="itemvalue"><phrase id="fldcaption" value="Érték"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_users"><phrase id="tblcaption" value="Felhasználó"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="_email"><phrase id="fldcaption" value="Email"/>
+</field>
+<field id="nickname"><phrase id="fldcaption" value="Becenév"/>
+</field>
+<field id="password"><phrase id="fldcaption" value="Jelszó"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="core_groupsid"><phrase id="fldcaption" value="Csoport"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="core_content"><phrase id="tblcaption" value="Tartalom"/>
+<phrase id="tblpagecaption1" value="Alap"/>
+<phrase id="tblpagecaption2" value="Html"/>
+<phrase id="tblpagecaption3" value="Kép"/>
+<phrase id="tblpagecaption4" value="File"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="core_systemid"><phrase id="fldcaption" value="Rendszer"/>
+</field>
+<field id="core_pageid"><phrase id="fldcaption" value="Oldal"/>
+</field>
+<field id="core_page_partid"><phrase id="fldcaption" value="Oldal rész"/>
+</field>
+<field id="core_content_typeid"><phrase id="fldcaption" value="Típus"/>
+</field>
+<field id="contentname"><phrase id="fldcaption" value="Megnevezés"/>
+</field>
+<field id="contentlabel"><phrase id="fldcaption" value="Cimke"/>
+</field>
+<field id="contenttext"><phrase id="fldcaption" value="Szöveg"/>
+</field>
+<field id="contenthtml"><phrase id="fldcaption" value="Html"/>
+</field>
+<field id="contentimage"><phrase id="fldcaption" value="Kép"/>
+</field>
+<field id="contentmodalimage"><phrase id="fldcaption" value="Popup kép"/>
+</field>
+<field id="imagewidthmodal"><phrase id="fldcaption" value="Popup kép szélesség"/>
+</field>
+<field id="imageheightmodal"><phrase id="fldcaption" value="Popup kép Magasság"/>
+</field>
+<field id="contentfile"><phrase id="fldcaption" value="File"/>
+</field>
+<field id="contentlink"><phrase id="fldcaption" value="Link"/>
+</field>
+<field id="description"><phrase id="fldcaption" value="Leírás"/>
+</field>
+<field id="imagewidth"><phrase id="fldcaption" value="Kép szélesség"/>
+</field>
+<field id="imageheight"><phrase id="fldcaption" value="Kép magasság"/>
+</field>
+<field id="subcontent"><phrase id="fldcaption" value="Al tartalom"/>
+<phrase id="fldtagvalue1" value="1"/>
+<phrase id="fldtagcaption1" value="Igen"/>
+</field>
+<field id="core_contentid"><phrase id="fldcaption" value="Tartalom"/>
+</field>
+<field id="sequenceorder"><phrase id="fldcaption" value="Sorrend"/>
+</field>
+<field id="core_languageid"><phrase id="fldcaption" value="Nyelv"/>
+</field>
+<field id="core_statusid"><phrase id="fldcaption" value="Státusz"/>
+</field>
+<field id="insertuserid"><phrase id="fldcaption" value="Rögzítő"/>
+</field>
+<field id="insertwhen"><phrase id="fldcaption" value="Rögzítve"/>
+</field>
+<field id="modifyuserid"><phrase id="fldcaption" value="Módosító"/>
+</field>
+<field id="modifywhen"><phrase id="fldcaption" value="Módosítva"/>
+</field>
+</table>
+<table id="writeus"><phrase id="tblcaption" value="Kapcsolat"/>
+<field id="id"><phrase id="fldcaption" value="Azonosító"/>
+</field>
+<field id="towho"><phrase id="fldcaption" value="Kinek"/>
+</field>
+<field id="name"><phrase id="fldcaption" value="Név"/>
+</field>
+<field id="_email"><phrase id="fldcaption" value="Kitől"/>
+</field>
+<field id="phone"><phrase id="fldcaption" value="Telefon"/>
+</field>
+<field id="subject"><phrase id="fldcaption" value="Tárgy"/>
+</field>
+<field id="message"><phrase id="fldcaption" value="Üzenet"/>
+</field>
+<field id="sendwhen"><phrase id="fldcaption" value="Mikor"/>
+</field>
+</table>
+</project>
+</ew-language>

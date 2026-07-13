@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<configuration date="2016/05/04" author="e.World Technology Ltd.">
+<project id="{50F03185-E410-4147-AB84-3A88BCD826DB}" file="C:\Projects\primecoders\wcf\wcf.pmp" name="wcf" product="PHPMaker" version="12.0" datetime="2016/05/04 14:05:01" languagefolder="phplang" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0">
+<table id="core_content" name="core_content" caption="Tartalom" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_content_type" name="core_content_type" caption="Tartalom típus" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_groups" name="core_groups" caption="Csoport" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_groups_permissions" name="core_groups_permissions" caption="Csoport jogok" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_language" name="core_language" caption="Nyelv" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_page" name="core_page" caption="Oldal" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_page_part" name="core_page_part" caption="Oldal rész" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_status" name="core_status" caption="Státusz" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_system" name="core_system" caption="Rendszer" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="core_users" name="core_users" caption="Felhasználó" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+<table id="writeus" name="writeus" caption="Kapcsolat" userlevel="-2,&quot;Anonymous&quot;,0;0,&quot;Default&quot;,0" priv="1"/>
+</project></configuration>
